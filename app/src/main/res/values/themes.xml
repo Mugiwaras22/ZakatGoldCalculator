@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.ZakatGoldCalculator" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#DAA520</item>
+        <item name="colorPrimaryDark">#B8860B</item>
+        <item name="colorAccent">#4CAF50</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:colorBackground">#121212</item>
+        <item name="colorSurface">#121212</item>
+        <item name="android:listDivider">@null</item>
+    </style>
+</resources>

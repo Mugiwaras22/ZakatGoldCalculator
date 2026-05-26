@@ -1,0 +1,11 @@
+<resources>
+    <color name="colorPrimary">#DAA520</color>
+    <color name="colorPrimaryDark">#B8860B</color>
+    <color name="colorAccent">#4CAF50</color>
+    <color name="backgroundColor">#121212</color>
+    <color name="cardColor">#1E1E1E</color>
+    <color name="goldText">#DAA520</color>
+    <color name="greenAccent">#4CAF50</color>
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#AAAAAA</color>
+</resources>

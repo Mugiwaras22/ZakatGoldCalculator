@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <ImageView
+            android:src="@mipmap/ic_launcher"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:text="Zakat Gold Calculator"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#B8860B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Version 1.0"
+            android:textSize="14sp"
+            android:textColor="#888"
+            android:layout_marginBottom="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Developer Info Card -->
+        <TextView
+            android:text="Developer Information"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#5C4500"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:text="Name: Muhammad Amirul Farhan\nStudent No: 2024371107\nProgramme: ICT602\nGroup: RCDCS2515A"
+            android:textSize="14sp"
+            android:textColor="#333"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Copyright -->
+        <TextView
+            android:text="© 2026 Muhammad Amirul Farhan.\nAll rights reserved."
+            android:textSize="13sp"
+            android:textColor="#888"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Clickable GitHub URL -->
+        <TextView
+            android:id="@+id/tvGithub"
+            android:text="View Source Code on GitHub"
+            android:textSize="14sp"
+            android:textColor="#1D9E75"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>
